@@ -1,0 +1,48 @@
+{
+  "dataset": "LibriTTS test-clean",
+  "split_protocol": "Internal speaker-disjoint training, validation and held-out splits",
+  "speaker_counts": {
+    "heldout": 4,
+    "validation": 4,
+    "train": 31
+  },
+  "clip_counts": {
+    "train": 18989,
+    "validation": 1484,
+    "heldout": 2696
+  },
+  "speaker_split_seed": 731,
+  "active_bin_threshold_db_relative_to_reference_clip_peak": -40,
+  "architecture": "F5-TTS 1.1.17 DiT, conditional residual Flow Matching",
+  "conditioning": "Mel decoded from the SVG geometry",
+  "integration": "Heun",
+  "completed_epochs": 32,
+  "best_epoch": 32,
+  "parameters": 22201840,
+  "heldout": {
+    "coarse_mae_db": 3.238346740541543,
+    "flow_mae_db": 2.868297361832344,
+    "coarse_active_mae_db": 3.627440647834495,
+    "flow_active_mae_db": 2.66142100521935,
+    "pairs": 2696,
+    "solver_steps": 8
+  },
+  "featured_example": {
+    "id": "237_134493_000009_000002-00128",
+    "speaker": "237",
+    "source": "237/134493/237_134493_000009_000002.wav",
+    "start_frame": 128,
+    "frames": 128,
+    "valid_samples": 32768,
+    "svg_bytes": 18940,
+    "curves": 573,
+    "direct": {
+      "mae_db": 3.3093018531799316,
+      "active_mae_db": 4.033892631530762
+    },
+    "flow": {
+      "mae_db": 2.8679816722869873,
+      "active_mae_db": 2.7238640785217285
+    }
+  }
+}

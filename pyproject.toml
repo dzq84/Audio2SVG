@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audio2svg"
+version = "0.1.0"
+description = "A geometric audio codec built on editable SVG spectrogram contours."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.23,<3",
+  "scipy>=1.10",
+  "contourpy>=1.2",
+  "cairosvg>=2.7",
+  "pillow>=9.5",
+  "defusedxml>=0.7",
+  "librosa>=0.10",
+  "soundfile>=0.12",
+]
+
+[project.optional-dependencies]
+vocoder = ["torch>=2.5", "huggingface-hub>=0.24", "einops>=0.7", "packaging>=23"]
+
+[project.scripts]
+audio2svg = "audio_code.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["audio_code*"]

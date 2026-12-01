@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Audio2SVG">
+  <style>
+    .contours { stroke: #211d1a; }
+    @media (prefers-color-scheme: dark) { .contours { stroke: #e9e3da; } }
+  </style>
+  <g class="contours" fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M6 45 C17 45 20 15 32 15 S47 45 58 45"/>
+    <path d="M18 45 C24 45 26 30 32 30 S40 45 46 45"/>
+  </g>
+</svg>

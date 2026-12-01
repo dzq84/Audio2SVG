@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use Audio2SVG, please cite it as software."
+type: software
+title: "Audio2SVG"
+version: "0.1.0"
+authors:
+  - family-names: Dai
+    given-names: Zheqi
+  - family-names: He
+    given-names: Haolin
+  - family-names: Kong
+    given-names: Qiuqiang
