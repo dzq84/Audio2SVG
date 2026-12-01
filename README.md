@@ -80,7 +80,7 @@ If you use Audio2SVG, please cite it as software. [Citation metadata](CITATION.c
 ```bibtex
 @software{dai2026audio2svg,
   title   = {{Audio2SVG}},
-  author  = {Dai, Zheqi and He, Haolin and Kong, Qiuqiang},
+  author  = {Zheqi Dai and Haolin He and Qiuqiang Kong},
   year    = {2026},
   version = {0.1.0}
 }
