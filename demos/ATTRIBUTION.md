@@ -1,6 +1,8 @@
 # Demo attributions
 
-Each demo uses a short mono excerpt resampled to 22.05 kHz. The rendered image, SVG, Mel arrays and reconstructed WAV are generated from that excerpt.
+The recording-based demos below use short mono excerpts resampled to 22.05 kHz. The rendered image, SVG, Mel arrays and reconstructed WAV are generated from each excerpt.
+
+The [agent-authored samples](agent-samples/) are synthesized from SVG code.
 
 LibriTTS source corpus is provided by Heiga Zen and colleagues under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [LibriTTS release and citations](https://www.openslr.org/60/).
 

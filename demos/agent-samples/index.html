@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audio2SVG · Agent-authored audio samples</title><style>*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#22211e;--dim:#5e5a51;--accent:#8c3a2a;--paper:#faf8f2;--line:#d8d2c5}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:48px 28px 40px}
+header{border-bottom:1px solid var(--line);padding-bottom:23px}
+h1,h2,h3{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em}
+h1{font-size:clamp(35px,6vw,68px);line-height:1.04}
+h2{font-size:40px;margin-bottom:12px}
+h3{font-size:21px;line-height:1.25}
+p{margin:10px 0;color:var(--dim)}
+header p{max-width:66ch}
+.project-link{display:inline-block;margin-bottom:12px;font-size:14px}
+a{color:var(--accent);text-underline-offset:.19em}
+nav{display:flex;flex-wrap:wrap;gap:4px 21px;margin-top:17px}
+.figure-switch{margin-top:15px}
+section{padding:26px 0 32px;border-bottom:1px solid var(--line);scroll-margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+article{min-width:0;border-top:1px solid var(--line);padding-top:16px;display:grid;align-content:start;gap:9px}
+.description{margin:0;min-height:3.15em}
+.switch{display:flex;gap:5px;width:fit-content;padding:3px;border:1px solid var(--line);border-radius:6px}
+button{border:0;border-radius:3px;background:transparent;padding:5px 10px;font:inherit;font-size:14px;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:#e9dfd3;color:#692518;font-weight:600}
+audio{display:block;width:100%;height:45px}
+figure{margin:3px 0 0}
+figure img{display:block;width:100%;height:auto;aspect-ratio:1;background:#171220}
+figure a{display:block}
+figcaption{display:flex;justify-content:space-between;gap:7px;padding-top:4px;color:var(--dim);font-size:13px}
+.files{display:flex;flex-wrap:wrap;gap:3px 17px;font-size:14px}
+details{font-size:14px}
+summary{cursor:pointer;color:var(--ink)}
+pre{max-height:24rem;overflow:auto;background:#eeebe3;padding:12px;font:13px/1.45 ui-monospace,monospace;tab-size:2}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #8c3a2a;outline-offset:3px}
+@media(max-width:660px){main{padding:29px 17px 30px}.grid{grid-template-columns:minmax(0,1fr)}.description{min-height:0}}</style></head>
+<body><main>
+<header>
+<a class="project-link" href="../../index.html">← Audio2SVG</a>
+<h1>Agent-authored audio samples</h1>
+<p>An agent wrote each sound directly as SVG code. BigVGAN synthesizes the audio from the decoded Mel spectrogram.</p>
+<nav aria-label="Sound families"><a href="#birds">Birds</a><a href="#dogs">Dogs</a><a href="#cats">Cats</a></nav>
+<div class="switch figure-switch" role="group" aria-label="Figure type">
+  <button type="button" aria-pressed="true" data-view="svg">SVG render</button>
+  <button type="button" aria-pressed="false" data-view="mel">Mel from WAV</button>
+</div>
+</header>
+<section id="birds" aria-labelledby="birds-heading"><h2 id="birds-heading">Birds</h2><div class="grid">
+        <article data-sample="birds-pickups">
+          <h3>Short bird calls</h3>
+          <p class="description">Separated chirps with bends, harmonics and gaps.</p>
+          <div class="switch" role="group" aria-label="Short bird calls version">
+            <button type="button" aria-pressed="true" data-take="latest">Color contours</button>
+            <button type="button" aria-pressed="false" data-take="earlier">Grayscale texture</button>
+          </div>
+          <audio aria-label="Short bird calls playback" controls preload="metadata" src="assets/birds-pickups.wav"></audio>
+          <figure>
+            <a class="figure-link" href="assets/birds-pickups.svg"><img width="512" height="512" src="assets/birds-pickups.svg"
+              alt="SVG rendering of short bird calls"></a>
+            <figcaption><span>Mel bands ↑</span><span>2.59 s · Time →</span></figcaption>
+          </figure>
+          <div class="files"><a class="wave-link" href="assets/birds-pickups.wav" download>WAV</a>
+            <a class="svg-link" href="assets/birds-pickups.svg">Open SVG</a>
+            <a class="source-link" href="assets/birds-pickups.svg.txt" target="_blank" rel="noopener">SVG source ↗</a></div>
+          <details><summary>Read SVG code</summary><pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot;
+     preserveAspectRatio=&quot;none&quot; data-format=&quot;audio-code-mel-v1&quot; data-frames=&quot;223&quot;&gt;
+  &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;#ffffff&quot;/&gt;
+  &lt;g id=&quot;short-pickups&quot;&gt;
+    &lt;!-- A rising edge, a concentrated ridge and a splinter of the octave. --&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M65 438 Q79 359 104 336 Q124 275 144 312 Q160 369 182 378 Q168 417 145 363 Q127 335 112 367 Q91 436 65 438 Z M219 470 Q232 381 259 353 Q281 316 301 351 Q324 410 351 419 Q329 449 309 413 Q284 358 267 392 Q245 456 219 470 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M76 416 Q91 353 110 329 Q124 299 139 317 Q154 349 169 369 Q156 375 142 341 Q127 319 114 348 Q95 387 76 416 Z M231 439 Q244 379 265 361 Q281 332 297 360 Q319 402 338 416 Q318 418 301 385 Q281 352 268 379 Q249 415 231 439 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M97 376 Q116 323 128 315 Q138 314 148 338 Q136 325 129 330 Q116 335 97 376 Z M257 392 Q276 350 286 348 Q296 355 305 374 Q294 367 286 362 Q273 367 257 392 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M100 180 Q121 105 132 107 Q147 120 157 151 Q135 132 128 132 Q113 162 100 180 Z M255 225 Q279 143 296 162 Q310 185 319 221 Q301 198 293 181 Q278 174 255 225 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;longer-fall&quot;&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M442 504 Q475 403 512 341 Q545 268 578 302 Q614 369 651 382 Q682 345 708 371 Q749 436 782 449 Q812 433 853 470 Q888 475 914 523 Q869 551 829 499 Q800 512 766 496 Q722 480 697 432 Q681 408 654 425 Q615 467 576 387 Q555 347 532 390 Q488 496 442 504 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M468 481 Q489 413 521 350 Q551 290 575 318 Q607 377 639 402 Q661 415 683 389 Q704 372 721 406 Q753 457 776 471 Q805 461 838 483 Q870 494 896 518 Q866 521 837 496 Q806 480 776 484 Q745 484 716 434 Q696 408 687 411 Q668 437 641 430 Q602 413 575 355 Q556 327 534 360 Q497 444 468 481 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M500 411 Q533 336 555 322 Q566 321 579 347 Q565 338 556 338 Q534 354 500 411 Z M612 405 Q636 418 653 422 Q664 420 677 405 Q667 431 649 433 Q628 429 612 405 Z M760 465 Q780 472 800 472 Q819 479 836 490 Q810 487 796 484 Q776 483 760 465 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M519 206 Q543 124 561 128 Q582 143 593 182 Q572 169 563 152 Q546 149 519 206 Z M681 193 Q699 161 713 181 Q727 199 735 226 Q718 210 709 196 Q695 187 681 193 Z M758 276 Q781 248 802 263 Q826 280 846 311 Q817 303 800 283 Q778 283 758 276 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre></details><template><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot;
+     preserveAspectRatio=&quot;none&quot; data-format=&quot;audio2svg-filter-prototype-v1&quot; data-frames=&quot;223&quot;&gt;
+  &lt;defs&gt;
+    &lt;linearGradient id=&quot;outdoor-floor&quot; x2=&quot;0&quot; y2=&quot;1&quot; color-interpolation=&quot;sRGB&quot;&gt;
+      &lt;stop offset=&quot;0&quot; stop-color=&quot;#666666&quot;/&gt;&lt;stop offset=&quot;.45&quot; stop-color=&quot;#7c7c7c&quot;/&gt;
+      &lt;stop offset=&quot;.72&quot; stop-color=&quot;#797979&quot;/&gt;&lt;stop offset=&quot;.92&quot; stop-color=&quot;#999999&quot;/&gt;
+      &lt;stop offset=&quot;1&quot; stop-color=&quot;#858585&quot;/&gt;
+    &lt;/linearGradient&gt;
+    &lt;filter id=&quot;grain&quot; x=&quot;0&quot; y=&quot;0&quot; width=&quot;1024&quot; height=&quot;1024&quot;
+            filterUnits=&quot;userSpaceOnUse&quot; primitiveUnits=&quot;userSpaceOnUse&quot; color-interpolation-filters=&quot;sRGB&quot;&gt;
+      &lt;feTurbulence type=&quot;fractalNoise&quot; baseFrequency=&quot;.161 .050&quot; numOctaves=&quot;2&quot; seed=&quot;91&quot; result=&quot;fine&quot;/&gt;
+      &lt;feTurbulence type=&quot;fractalNoise&quot; baseFrequency=&quot;.031 .013&quot; numOctaves=&quot;2&quot; seed=&quot;23&quot; result=&quot;slow&quot;/&gt;
+      &lt;feColorMatrix in=&quot;fine&quot; type=&quot;matrix&quot; result=&quot;fine-gray&quot; values=&quot;1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1&quot;/&gt;
+      &lt;feColorMatrix in=&quot;slow&quot; type=&quot;matrix&quot; result=&quot;slow-gray&quot; values=&quot;1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1&quot;/&gt;
+      &lt;feComposite in=&quot;fine-gray&quot; in2=&quot;slow-gray&quot; operator=&quot;arithmetic&quot; k2=&quot;.70&quot; k3=&quot;.30&quot; result=&quot;texture&quot;/&gt;
+      &lt;feComposite in=&quot;SourceGraphic&quot; in2=&quot;texture&quot; operator=&quot;arithmetic&quot; k2=&quot;1&quot; k3=&quot;0.18&quot; k4=&quot;-0.09&quot;/&gt;
+    &lt;/filter&gt;
+  &lt;/defs&gt;
+  &lt;g id=&quot;outdoor-air&quot; filter=&quot;url(#grain)&quot;&gt;
+    &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;url(#outdoor-floor)&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;short-pickups&quot;&gt;
+    &lt;!-- A rising edge, a concentrated ridge and a splinter of the octave. --&gt;
+    &lt;path fill=&quot;#b5b5b5&quot; d=&quot;M65 438 Q79 359 104 336 Q124 275 144 312 Q160 369 182 378 Q168 417 145 363 Q127 335 112 367 Q91 436 65 438 Z M219 470 Q232 381 259 353 Q281 316 301 351 Q324 410 351 419 Q329 449 309 413 Q284 358 267 392 Q245 456 219 470 Z&quot;/&gt;
+    &lt;path fill=&quot;#d4d4d4&quot; d=&quot;M76 416 Q91 353 110 329 Q124 299 139 317 Q154 349 169 369 Q156 375 142 341 Q127 319 114 348 Q95 387 76 416 Z M231 439 Q244 379 265 361 Q281 332 297 360 Q319 402 338 416 Q318 418 301 385 Q281 352 268 379 Q249 415 231 439 Z&quot;/&gt;
+    &lt;path fill=&quot;#f0f0f0&quot; d=&quot;M97 376 Q116 323 128 315 Q138 314 148 338 Q136 325 129 330 Q116 335 97 376 Z M257 392 Q276 350 286 348 Q296 355 305 374 Q294 367 286 362 Q273 367 257 392 Z&quot;/&gt;
+    &lt;path fill=&quot;#c3c3c3&quot; d=&quot;M100 180 Q121 105 132 107 Q147 120 157 151 Q135 132 128 132 Q113 162 100 180 Z M255 225 Q279 143 296 162 Q310 185 319 221 Q301 198 293 181 Q278 174 255 225 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;longer-fall&quot;&gt;
+    &lt;path fill=&quot;#aeaeae&quot; d=&quot;M442 504 Q475 403 512 341 Q545 268 578 302 Q614 369 651 382 Q682 345 708 371 Q749 436 782 449 Q812 433 853 470 Q888 475 914 523 Q869 551 829 499 Q800 512 766 496 Q722 480 697 432 Q681 408 654 425 Q615 467 576 387 Q555 347 532 390 Q488 496 442 504 Z&quot;/&gt;
+    &lt;path fill=&quot;#d4d4d4&quot; d=&quot;M468 481 Q489 413 521 350 Q551 290 575 318 Q607 377 639 402 Q661 415 683 389 Q704 372 721 406 Q753 457 776 471 Q805 461 838 483 Q870 494 896 518 Q866 521 837 496 Q806 480 776 484 Q745 484 716 434 Q696 408 687 411 Q668 437 641 430 Q602 413 575 355 Q556 327 534 360 Q497 444 468 481 Z&quot;/&gt;
+    &lt;path fill=&quot;#ededed&quot; d=&quot;M500 411 Q533 336 555 322 Q566 321 579 347 Q565 338 556 338 Q534 354 500 411 Z M612 405 Q636 418 653 422 Q664 420 677 405 Q667 431 649 433 Q628 429 612 405 Z M760 465 Q780 472 800 472 Q819 479 836 490 Q810 487 796 484 Q776 483 760 465 Z&quot;/&gt;
+    &lt;path fill=&quot;#bdbdbd&quot; d=&quot;M519 206 Q543 124 561 128 Q582 143 593 182 Q572 169 563 152 Q546 149 519 206 Z M681 193 Q699 161 713 181 Q727 199 735 226 Q718 210 709 196 Q695 187 681 193 Z M758 276 Q781 248 802 263 Q826 280 846 311 Q817 303 800 283 Q778 283 758 276 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></template>
+        </article>
+        <article data-sample="birds-duet">
+          <h3>Two birds trading calls</h3>
+          <p class="description">Two registers and staggered responses.</p>
+          <div class="switch" role="group" aria-label="Two birds trading calls version">
+            <button type="button" aria-pressed="true" data-take="latest">Color contours</button>
+            <button type="button" aria-pressed="false" data-take="earlier">Grayscale texture</button>
+          </div>
+          <audio aria-label="Two birds trading calls playback" controls preload="metadata" src="assets/birds-duet.wav"></audio>
+          <figure>
+            <a class="figure-link" href="assets/birds-duet.svg"><img width="512" height="512" src="assets/birds-duet.svg"
+              alt="SVG rendering of two birds trading calls"></a>
+            <figcaption><span>Mel bands ↑</span><span>3.74 s · Time →</span></figcaption>
+          </figure>
+          <div class="files"><a class="wave-link" href="assets/birds-duet.wav" download>WAV</a>
+            <a class="svg-link" href="assets/birds-duet.svg">Open SVG</a>
+            <a class="source-link" href="assets/birds-duet.svg.txt" target="_blank" rel="noopener">SVG source ↗</a></div>
+          <details><summary>Read SVG code</summary><pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot;
+     preserveAspectRatio=&quot;none&quot; data-format=&quot;audio-code-mel-v1&quot; data-frames=&quot;322&quot;&gt;
+  &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;#ffffff&quot;/&gt;
+  &lt;g id=&quot;near-bird&quot;&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M61 469 Q83 369 112 349 Q143 286 162 328 Q192 402 220 410 Q192 447 168 396 Q145 341 123 395 Q96 460 61 469 Z M472 454 Q497 346 524 318 Q551 269 571 317 Q601 386 638 411 Q608 447 580 405 Q551 348 532 374 Q507 430 472 454 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M77 442 Q99 381 120 352 Q143 308 160 343 Q185 396 207 408 Q185 415 166 369 Q146 333 128 362 Q106 406 77 442 Z M490 431 Q510 358 532 331 Q552 292 570 333 Q600 390 626 413 Q599 415 575 369 Q557 331 544 335 Q523 360 490 431 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M104 397 Q127 342 142 335 Q153 329 164 354 Q150 344 140 350 Q123 363 104 397 Z M524 363 Q540 324 553 317 Q564 316 572 343 Q561 331 553 334 Q539 337 524 363 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M110 201 Q134 125 151 130 Q170 148 181 181 Q157 165 149 154 Q134 145 110 201 Z M517 179 Q540 102 559 115 Q581 136 592 185 Q569 170 557 141 Q541 130 517 179 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;far-bird&quot;&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M258 414 Q277 353 304 320 Q330 273 348 312 Q369 371 391 373 Q375 410 351 368 Q333 322 317 348 Q291 405 258 414 Z M390 413 Q402 355 421 339 Q443 309 457 337 Q480 374 494 392 Q473 410 458 377 Q443 346 427 374 Q412 405 390 413 Z M729 439 Q754 349 783 320 Q814 268 839 313 Q862 365 892 364 Q914 366 942 411 Q925 450 896 414 Q868 420 841 374 Q815 340 796 369 Q768 429 729 439 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M278 397 Q294 353 312 335 Q331 304 344 330 Q362 369 379 381 Q367 378 351 348 Q339 324 330 332 Q312 344 278 397 Z M408 391 Q418 361 431 351 Q442 337 452 352 Q464 373 481 388 Q463 383 453 367 Q442 350 433 365 Q422 377 408 391 Z M746 417 Q765 365 789 336 Q818 299 836 326 Q858 377 886 383 Q914 388 935 410 Q909 406 884 397 Q857 396 837 354 Q817 323 800 342 Q779 360 746 417 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M303 355 Q320 326 331 321 Q342 320 349 340 Q338 332 331 332 Q319 340 303 355 Z M778 367 Q799 331 810 325 Q822 319 834 340 Q821 333 813 339 Q801 346 778 367 Z M860 385 Q881 392 893 389 Q909 390 918 409 Q901 401 892 401 Q873 401 860 385 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M289 193 Q314 117 336 121 Q354 140 368 191 Q344 179 336 150 Q318 140 289 193 Z M769 175 Q798 116 816 114 Q843 137 852 180 Q831 160 815 141 Q797 142 769 175 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre></details><template><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot;
+     preserveAspectRatio=&quot;none&quot; data-format=&quot;audio2svg-filter-prototype-v1&quot; data-frames=&quot;322&quot;&gt;
+  &lt;defs&gt;
+    &lt;linearGradient id=&quot;air-spectrum&quot; x2=&quot;0&quot; y2=&quot;1&quot; color-interpolation=&quot;sRGB&quot;&gt;
+      &lt;stop offset=&quot;0&quot; stop-color=&quot;#6f6f6f&quot;/&gt;&lt;stop offset=&quot;.25&quot; stop-color=&quot;#797979&quot;/&gt;
+      &lt;stop offset=&quot;.54&quot; stop-color=&quot;#858585&quot;/&gt;&lt;stop offset=&quot;.79&quot; stop-color=&quot;#8c8c8c&quot;/&gt;
+      &lt;stop offset=&quot;.93&quot; stop-color=&quot;#a1a1a1&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#909090&quot;/&gt;
+    &lt;/linearGradient&gt;
+    &lt;filter id=&quot;grain&quot; x=&quot;0&quot; y=&quot;0&quot; width=&quot;1024&quot; height=&quot;1024&quot;
+            filterUnits=&quot;userSpaceOnUse&quot; primitiveUnits=&quot;userSpaceOnUse&quot; color-interpolation-filters=&quot;sRGB&quot;&gt;
+      &lt;feTurbulence type=&quot;fractalNoise&quot; baseFrequency=&quot;.119 .049&quot; numOctaves=&quot;2&quot; seed=&quot;57&quot; result=&quot;fine&quot;/&gt;
+      &lt;feTurbulence type=&quot;fractalNoise&quot; baseFrequency=&quot;.026 .011&quot; numOctaves=&quot;2&quot; seed=&quot;113&quot; result=&quot;slow&quot;/&gt;
+      &lt;feColorMatrix in=&quot;fine&quot; type=&quot;matrix&quot; result=&quot;fine-gray&quot; values=&quot;1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1&quot;/&gt;
+      &lt;feColorMatrix in=&quot;slow&quot; type=&quot;matrix&quot; result=&quot;slow-gray&quot; values=&quot;1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1&quot;/&gt;
+      &lt;feComposite in=&quot;fine-gray&quot; in2=&quot;slow-gray&quot; operator=&quot;arithmetic&quot; k2=&quot;.72&quot; k3=&quot;.28&quot; result=&quot;texture&quot;/&gt;
+      &lt;feComposite in=&quot;SourceGraphic&quot; in2=&quot;texture&quot; operator=&quot;arithmetic&quot; k2=&quot;1&quot; k3=&quot;0.208&quot; k4=&quot;-0.104&quot;/&gt;
+    &lt;/filter&gt;
+  &lt;/defs&gt;
+  &lt;g id=&quot;outdoor-air&quot; filter=&quot;url(#grain)&quot;&gt;
+    &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;url(#air-spectrum)&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;near-bird&quot;&gt;
+    &lt;path fill=&quot;#b5b5b5&quot; d=&quot;M61 469 Q83 369 112 349 Q143 286 162 328 Q192 402 220 410 Q192 447 168 396 Q145 341 123 395 Q96 460 61 469 Z M472 454 Q497 346 524 318 Q551 269 571 317 Q601 386 638 411 Q608 447 580 405 Q551 348 532 374 Q507 430 472 454 Z&quot;/&gt;
+    &lt;path fill=&quot;#d9d9d9&quot; d=&quot;M77 442 Q99 381 120 352 Q143 308 160 343 Q185 396 207 408 Q185 415 166 369 Q146 333 128 362 Q106 406 77 442 Z M490 431 Q510 358 532 331 Q552 292 570 333 Q600 390 626 413 Q599 415 575 369 Q557 331 544 335 Q523 360 490 431 Z&quot;/&gt;
+    &lt;path fill=&quot;#f5f5f5&quot; d=&quot;M104 397 Q127 342 142 335 Q153 329 164 354 Q150 344 140 350 Q123 363 104 397 Z M524 363 Q540 324 553 317 Q564 316 572 343 Q561 331 553 334 Q539 337 524 363 Z&quot;/&gt;
+    &lt;path fill=&quot;#bfbfbf&quot; d=&quot;M110 201 Q134 125 151 130 Q170 148 181 181 Q157 165 149 154 Q134 145 110 201 Z M517 179 Q540 102 559 115 Q581 136 592 185 Q569 170 557 141 Q541 130 517 179 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;far-bird&quot;&gt;
+    &lt;path fill=&quot;#a9a9a9&quot; d=&quot;M258 414 Q277 353 304 320 Q330 273 348 312 Q369 371 391 373 Q375 410 351 368 Q333 322 317 348 Q291 405 258 414 Z M390 413 Q402 355 421 339 Q443 309 457 337 Q480 374 494 392 Q473 410 458 377 Q443 346 427 374 Q412 405 390 413 Z M729 439 Q754 349 783 320 Q814 268 839 313 Q862 365 892 364 Q914 366 942 411 Q925 450 896 414 Q868 420 841 374 Q815 340 796 369 Q768 429 729 439 Z&quot;/&gt;
+    &lt;path fill=&quot;#d0d0d0&quot; d=&quot;M278 397 Q294 353 312 335 Q331 304 344 330 Q362 369 379 381 Q367 378 351 348 Q339 324 330 332 Q312 344 278 397 Z M408 391 Q418 361 431 351 Q442 337 452 352 Q464 373 481 388 Q463 383 453 367 Q442 350 433 365 Q422 377 408 391 Z M746 417 Q765 365 789 336 Q818 299 836 326 Q858 377 886 383 Q914 388 935 410 Q909 406 884 397 Q857 396 837 354 Q817 323 800 342 Q779 360 746 417 Z&quot;/&gt;
+    &lt;path fill=&quot;#e7e7e7&quot; d=&quot;M303 355 Q320 326 331 321 Q342 320 349 340 Q338 332 331 332 Q319 340 303 355 Z M778 367 Q799 331 810 325 Q822 319 834 340 Q821 333 813 339 Q801 346 778 367 Z M860 385 Q881 392 893 389 Q909 390 918 409 Q901 401 892 401 Q873 401 860 385 Z&quot;/&gt;
+    &lt;path fill=&quot;#adadad&quot; d=&quot;M289 193 Q314 117 336 121 Q354 140 368 191 Q344 179 336 150 Q318 140 289 193 Z M769 175 Q798 116 816 114 Q843 137 852 180 Q831 160 815 141 Q797 142 769 175 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></template>
+        </article></div></section><section id="dogs" aria-labelledby="dogs-heading"><h2 id="dogs-heading">Dogs</h2><div class="grid">
+        <article data-sample="dog-alert">
+          <h3>Alert bark</h3>
+          <p class="description">One sharp bark with a brief resonant decay.</p>
+          <div class="switch" role="group" aria-label="Alert bark version">
+            <button type="button" aria-pressed="true" data-take="latest">Refined</button>
+            <button type="button" aria-pressed="false" data-take="earlier">Earlier</button>
+          </div>
+          <audio aria-label="Alert bark playback" controls preload="metadata" src="assets/dog-alert.wav"></audio>
+          <figure>
+            <a class="figure-link" href="assets/dog-alert.svg"><img width="512" height="512" src="assets/dog-alert.svg"
+              alt="SVG rendering of alert bark"></a>
+            <figcaption><span>Mel bands ↑</span><span>1.02 s · Time →</span></figcaption>
+          </figure>
+          <div class="files"><a class="wave-link" href="assets/dog-alert.wav" download>WAV</a>
+            <a class="svg-link" href="assets/dog-alert.svg">Open SVG</a>
+            <a class="source-link" href="assets/dog-alert.svg.txt" target="_blank" rel="noopener">SVG source ↗</a></div>
+          <details><summary>Read SVG code</summary><pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot; preserveAspectRatio=&quot;none&quot; data-format=&quot;audio-code-mel-v1&quot; data-frames=&quot;88&quot;&gt;
+  &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;#ffffff&quot;/&gt;
+  &lt;g id=&quot;quick-burst&quot;&gt;
+    &lt;path fill=&quot;#43f787&quot; d=&quot;M143 998 Q141 166 203 59 Q278 -13 371 243 Q440 386 481 891 Q456 1011 328 1022 L154 1024 Z&quot;/&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M151 994 Q154 216 209 109 Q273 78 355 289 Q419 459 457 898 Q417 993 317 1014 L159 1017 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M160 991 Q160 293 219 180 Q272 147 330 311 Q377 426 430 907 Q391 993 301 1010 L169 1008 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M172 980 Q180 391 232 255 Q275 250 316 410 Q354 534 396 915 Q343 986 270 998 L178 994 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M183 959 Q190 468 241 343 Q279 357 304 465 Q339 597 361 899 Q331 968 278 983 L187 979 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;mouth-resonances&quot;&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M186 904 Q192 658 229 537 Q279 478 309 633 Q334 745 340 925 Q276 970 215 952 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M198 893 Q215 860 240 851 Q270 856 299 883 Q325 906 366 906 Q340 928 296 913 Q244 879 202 917 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M203 780 Q216 721 246 713 Q276 709 300 762 Q329 798 347 808 Q308 819 287 778 Q245 752 211 794 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M212 565 Q230 513 254 507 Q276 495 286 542 Q265 566 246 548 Q230 578 212 565 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M203 413 Q214 332 228 310 Q249 301 256 358 Q231 359 203 413 Z M269 471 Q280 406 291 431 Q308 461 318 518 Q297 507 280 490 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M190 213 Q205 142 224 162 Q231 191 220 226 Q204 223 190 213 Z M354 650 Q381 633 396 692 Q408 762 418 802 Q392 796 370 760 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;forward-mouth-and-air&quot;&gt;
+    &lt;path fill=&quot;#a11201&quot; d=&quot;M202 762 Q209 701 224 690 Q239 684 249 729 Q259 770 280 784 Q257 798 241 767 Q225 739 202 762 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M201 666 Q207 609 224 590 Q243 586 254 626 Q264 648 289 671 Q270 688 249 655 Q226 626 201 666 Z M234 560 Q246 500 265 507 Q285 508 294 558 Q277 578 255 552 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M191 451 Q199 321 212 306 Q226 311 227 359 Q221 406 208 458 Z M231 300 Q241 196 252 209 Q269 231 273 287 Q256 300 231 300 Z M283 480 Q299 417 315 448 Q338 482 344 554 Q313 538 299 508 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M263 385 Q270 316 283 325 Q299 336 305 402 Q285 417 263 385 Z M326 620 Q334 557 347 593 Q365 648 368 694 Q344 683 326 620 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre></details><template><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot; preserveAspectRatio=&quot;none&quot; data-format=&quot;audio-code-mel-v1&quot; data-frames=&quot;88&quot;&gt;
+  &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;#ffffff&quot;/&gt;
+  &lt;g id=&quot;quick-burst&quot;&gt;
+    &lt;path fill=&quot;#43f787&quot; d=&quot;M143 998 Q141 166 203 59 Q278 -13 371 243 Q440 386 481 891 Q456 1011 328 1022 L154 1024 Z&quot;/&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M151 994 Q154 216 209 109 Q273 78 355 289 Q419 459 457 898 Q417 993 317 1014 L159 1017 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M160 991 Q160 293 219 180 Q272 147 330 311 Q377 426 430 907 Q391 993 301 1010 L169 1008 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M172 980 Q180 391 232 255 Q275 250 316 410 Q354 534 396 915 Q343 986 270 998 L178 994 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M183 959 Q190 468 241 343 Q279 357 304 465 Q339 597 361 899 Q331 968 278 983 L187 979 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;mouth-resonances&quot;&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M186 904 Q192 658 229 537 Q279 478 309 633 Q334 745 340 925 Q276 970 215 952 Z&quot;/&gt;
+    &lt;path fill=&quot;#a11201&quot; d=&quot;M198 893 Q215 860 240 851 Q270 856 299 883 Q325 906 366 906 Q340 928 296 913 Q244 879 202 917 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M203 780 Q216 721 246 713 Q276 709 300 762 Q329 798 347 808 Q308 819 287 778 Q245 752 211 794 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M212 565 Q230 513 254 507 Q276 495 286 542 Q265 566 246 548 Q230 578 212 565 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M203 413 Q214 332 228 310 Q249 301 256 358 Q231 359 203 413 Z M269 471 Q280 406 291 431 Q308 461 318 518 Q297 507 280 490 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M190 213 Q205 142 224 162 Q231 191 220 226 Q204 223 190 213 Z M354 650 Q381 633 396 692 Q408 762 418 802 Q392 796 370 760 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></template>
+        </article>
+        <article data-sample="dog-three-at-door">
+          <h3>Three barks at the door</h3>
+          <p class="description">Two quick barks followed by a louder third.</p>
+          <div class="switch" role="group" aria-label="Three barks at the door version">
+            <button type="button" aria-pressed="true" data-take="latest">Refined</button>
+            <button type="button" aria-pressed="false" data-take="earlier">Earlier</button>
+          </div>
+          <audio aria-label="Three barks at the door playback" controls preload="metadata" src="assets/dog-three-at-door.wav"></audio>
+          <figure>
+            <a class="figure-link" href="assets/dog-three-at-door.svg"><img width="512" height="512" src="assets/dog-three-at-door.svg"
+              alt="SVG rendering of three barks at the door"></a>
+            <figcaption><span>Mel bands ↑</span><span>2.04 s · Time →</span></figcaption>
+          </figure>
+          <div class="files"><a class="wave-link" href="assets/dog-three-at-door.wav" download>WAV</a>
+            <a class="svg-link" href="assets/dog-three-at-door.svg">Open SVG</a>
+            <a class="source-link" href="assets/dog-three-at-door.svg.txt" target="_blank" rel="noopener">SVG source ↗</a></div>
+          <details><summary>Read SVG code</summary><pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot; preserveAspectRatio=&quot;none&quot; data-format=&quot;audio-code-mel-v1&quot; data-frames=&quot;176&quot;&gt;
+  &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;#ffffff&quot;/&gt;
+  &lt;g id=&quot;two-quick-barks&quot;&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M86 998 Q95 135 135 144 Q179 142 219 846 Q239 918 278 1001 L207 1023 H92 Z M302 1004 Q309 205 345 174 Q387 114 421 657 Q451 881 498 1008 L444 1024 H309 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M97 988 Q104 276 140 238 Q171 222 202 766 Q220 899 251 990 L192 1013 H101 Z M310 993 Q319 290 349 251 Q383 236 410 720 Q444 915 475 999 L423 1013 H316 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M105 962 Q113 401 143 351 Q169 334 193 707 Q205 875 231 978 L178 1002 H111 Z M319 971 Q328 429 353 349 Q378 323 400 671 Q430 876 455 987 L410 1001 H325 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M113 945 Q124 510 148 468 Q169 453 178 663 Q191 852 213 957 Q178 988 118 985 Z M326 949 Q334 525 357 455 Q377 441 390 660 Q411 847 437 963 Q386 1003 331 983 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M121 891 Q134 858 153 853 Q169 865 187 895 Q198 901 216 920 Q194 932 175 908 Q149 883 122 913 Z M330 919 Q346 879 364 880 Q384 864 399 906 Q415 921 431 930 Q403 945 387 923 Q362 908 331 937 Z&quot;/&gt;
+    &lt;path fill=&quot;#a11201&quot; d=&quot;M128 890 Q147 863 168 876 Q180 896 189 899 Q173 905 159 891 Q139 891 128 900 Z M343 914 Q357 895 372 895 Q391 893 401 918 Q387 925 375 909 Q355 908 343 922 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M129 781 Q142 711 161 721 Q178 729 187 775 Q169 800 151 773 Z M343 799 Q349 730 366 726 Q388 730 396 802 Q377 802 362 778 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;last-louder-bark&quot;&gt;
+    &lt;path fill=&quot;#43f787&quot; d=&quot;M602 1004 Q615 174 664 88 Q725 30 802 297 Q847 455 872 755 Q899 905 964 1013 L892 1024 H608 Z&quot;/&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M611 998 Q628 247 670 141 Q720 118 784 320 Q826 503 852 767 Q877 920 932 1004 L864 1018 H617 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M622 990 Q640 377 678 249 Q721 235 762 404 Q803 546 825 793 Q864 941 902 1003 Q842 1021 769 1013 H628 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M630 974 Q647 485 685 339 Q722 329 748 461 Q779 575 799 779 Q826 906 859 989 Q788 1005 720 995 L637 996 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M638 951 Q659 557 689 461 Q718 443 740 585 Q769 738 768 859 Q789 938 825 977 Q751 1011 645 989 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M642 929 Q664 878 696 870 Q732 866 762 903 Q789 927 821 931 Q796 951 760 930 Q710 898 648 944 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M657 801 Q680 742 707 731 Q732 731 740 771 Q755 783 774 818 Q749 826 727 797 Q687 776 657 812 Z M661 600 Q681 535 714 539 Q736 556 737 613 Q706 612 684 588 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M650 385 Q664 304 683 293 Q702 294 709 354 Q677 363 650 385 Z M705 406 Q724 362 748 403 Q766 442 772 491 Q739 477 719 434 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;preceding-breath-and-bark-roughness&quot;&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M67 809 Q72 580 79 576 Q85 619 85 790 Z M283 821 Q285 608 293 617 Q302 641 299 815 Z M579 831 Q580 543 591 561 Q603 609 598 827 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M120 646 Q126 481 137 454 Q151 432 157 547 Q161 598 169 649 Q142 664 120 646 Z M334 658 Q338 493 352 464 Q365 462 367 532 Q374 588 383 648 Q354 681 334 658 Z M640 612 Q655 460 679 426 Q697 416 709 511 Q716 555 726 625 Q694 619 675 580 Q654 597 640 612 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M125 815 Q133 735 148 744 Q164 728 174 789 Q156 820 125 815 Z M342 830 Q345 749 362 735 Q378 741 385 806 Q359 835 342 830 Z M644 812 Q655 710 680 690 Q704 676 720 728 Q737 755 752 808 Q730 835 707 795 Q675 770 644 812 Z&quot;/&gt;
+    &lt;path fill=&quot;#a11201&quot; d=&quot;M657 783 Q668 728 686 718 Q709 714 721 752 Q733 787 746 797 Q721 807 704 766 Q687 749 657 783 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M145 383 Q149 292 159 289 Q169 337 178 378 Z M358 409 Q365 304 378 324 Q388 343 390 418 Z M654 331 Q663 238 680 241 Q690 287 698 333 Z M710 393 Q725 334 743 361 Q759 394 765 438 Q737 427 710 393 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre></details><template><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot; preserveAspectRatio=&quot;none&quot; data-format=&quot;audio-code-mel-v1&quot; data-frames=&quot;176&quot;&gt;
+  &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;#ffffff&quot;/&gt;
+  &lt;g id=&quot;two-quick-barks&quot;&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M86 998 Q95 135 135 144 Q179 142 219 846 Q239 918 278 1001 L207 1023 H92 Z M302 1004 Q309 205 345 174 Q387 114 421 657 Q451 881 498 1008 L444 1024 H309 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M97 988 Q104 276 140 238 Q171 222 202 766 Q220 899 251 990 L192 1013 H101 Z M310 993 Q319 290 349 251 Q383 236 410 720 Q444 915 475 999 L423 1013 H316 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M105 962 Q113 401 143 351 Q169 334 193 707 Q205 875 231 978 L178 1002 H111 Z M319 971 Q328 429 353 349 Q378 323 400 671 Q430 876 455 987 L410 1001 H325 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M113 945 Q124 510 148 468 Q169 453 178 663 Q191 852 213 957 Q178 988 118 985 Z M326 949 Q334 525 357 455 Q377 441 390 660 Q411 847 437 963 Q386 1003 331 983 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M121 891 Q134 858 153 853 Q169 865 187 895 Q198 901 216 920 Q194 932 175 908 Q149 883 122 913 Z M330 919 Q346 879 364 880 Q384 864 399 906 Q415 921 431 930 Q403 945 387 923 Q362 908 331 937 Z&quot;/&gt;
+    &lt;path fill=&quot;#a11201&quot; d=&quot;M128 890 Q147 863 168 876 Q180 896 189 899 Q173 905 159 891 Q139 891 128 900 Z M343 914 Q357 895 372 895 Q391 893 401 918 Q387 925 375 909 Q355 908 343 922 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M129 781 Q142 711 161 721 Q178 729 187 775 Q169 800 151 773 Z M343 799 Q349 730 366 726 Q388 730 396 802 Q377 802 362 778 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;last-louder-bark&quot;&gt;
+    &lt;path fill=&quot;#43f787&quot; d=&quot;M602 1004 Q615 174 664 88 Q725 30 802 297 Q847 455 872 755 Q899 905 964 1013 L892 1024 H608 Z&quot;/&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M611 998 Q628 247 670 141 Q720 118 784 320 Q826 503 852 767 Q877 920 932 1004 L864 1018 H617 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M622 990 Q640 377 678 249 Q721 235 762 404 Q803 546 825 793 Q864 941 902 1003 Q842 1021 769 1013 H628 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M630 974 Q647 485 685 339 Q722 329 748 461 Q779 575 799 779 Q826 906 859 989 Q788 1005 720 995 L637 996 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M638 951 Q659 557 689 461 Q718 443 740 585 Q769 738 768 859 Q789 938 825 977 Q751 1011 645 989 Z&quot;/&gt;
+    &lt;path fill=&quot;#a11201&quot; d=&quot;M642 929 Q664 878 696 870 Q732 866 762 903 Q789 927 821 931 Q796 951 760 930 Q710 898 648 944 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M657 801 Q680 742 707 731 Q732 731 740 771 Q755 783 774 818 Q749 826 727 797 Q687 776 657 812 Z M661 600 Q681 535 714 539 Q736 556 737 613 Q706 612 684 588 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M650 385 Q664 304 683 293 Q702 294 709 354 Q677 363 650 385 Z M705 406 Q724 362 748 403 Q766 442 772 491 Q739 477 719 434 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></template>
+        </article></div></section><section id="cats" aria-labelledby="cats-heading"><h2 id="cats-heading">Cats</h2><div class="grid">
+        <article data-sample="cat-question">
+          <h3>Rising meow</h3>
+          <p class="description">One upward inflection with a clipped end.</p>
+          <div class="switch" role="group" aria-label="Rising meow version">
+            <button type="button" aria-pressed="true" data-take="latest">Refined</button>
+            <button type="button" aria-pressed="false" data-take="earlier">Earlier</button>
+          </div>
+          <audio aria-label="Rising meow playback" controls preload="metadata" src="assets/cat-question.wav"></audio>
+          <figure>
+            <a class="figure-link" href="assets/cat-question.svg"><img width="512" height="512" src="assets/cat-question.svg"
+              alt="SVG rendering of rising meow"></a>
+            <figcaption><span>Mel bands ↑</span><span>1.07 s · Time →</span></figcaption>
+          </figure>
+          <div class="files"><a class="wave-link" href="assets/cat-question.wav" download>WAV</a>
+            <a class="svg-link" href="assets/cat-question.svg">Open SVG</a>
+            <a class="source-link" href="assets/cat-question.svg.txt" target="_blank" rel="noopener">SVG source ↗</a></div>
+          <details><summary>Read SVG code</summary><pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot; preserveAspectRatio=&quot;none&quot; data-format=&quot;audio-code-mel-v1&quot; data-frames=&quot;92&quot;&gt;
+  &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;#ffffff&quot;/&gt;
+  &lt;g id=&quot;breathy-onset&quot;&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M75 947 Q126 511 229 359 Q400 203 541 324 Q728 350 868 686 Q907 816 923 949 Q778 1013 612 964 L198 982 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M176 911 Q283 551 422 462 Q580 350 738 565 Q813 654 886 890 Q762 957 574 932 Q366 962 176 911 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M214 796 Q355 677 479 673 Q612 617 748 677 Q826 738 843 807 Q705 822 615 779 Q471 750 338 813 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;rising-meow&quot;&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M111 928 Q267 914 403 895 Q533 854 655 868 Q784 870 884 829 Q848 857 756 873 Q688 883 641 882 Q525 872 411 910 Q259 938 111 928 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M133 829 Q267 800 405 755 Q521 680 646 704 Q771 709 856 654 Q872 650 883 653 Q851 688 774 713 Q710 726 642 719 Q538 704 416 771 Q268 830 133 829 Z&quot;/&gt;
+    &lt;path fill=&quot;#a11201&quot; d=&quot;M305 793 Q365 766 420 741 Q483 705 530 703 Q552 701 576 703 Q531 715 489 725 Q450 737 417 749 Q354 781 305 793 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M152 744 Q257 722 398 661 Q542 556 644 580 Q783 582 863 526 Q827 578 777 592 Q706 605 638 599 Q535 585 408 675 Q275 751 152 744 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M218 630 Q311 601 407 553 Q546 466 647 490 Q763 486 844 441 Q822 480 763 495 Q713 513 642 505 Q535 497 416 570 Q309 633 218 630 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M251 549 Q341 518 432 463 Q561 393 647 419 Q736 407 807 378 Q759 427 687 432 Q632 444 582 422 Q477 448 424 482 Q329 536 251 549 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M317 451 Q437 360 517 351 Q588 336 644 365 Q729 347 786 318 Q753 363 659 380 Q612 367 566 370 Q460 374 317 451 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;!-- The nasal opening has closely spaced partials and then thins as the call rises. --&gt;
+  &lt;g id=&quot;nasal-overtones&quot;&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M108 916 Q184 898 247 898 Q325 885 403 886 Q479 871 534 866 Q591 869 649 864 Q770 862 863 838 Q827 860 776 865 Q703 879 647 873 Q579 877 531 877 Q454 881 403 898 Q322 894 248 911 Q169 912 108 920 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M204 510 Q312 461 404 411 Q538 335 643 360 Q732 353 816 302 Q790 341 741 363 Q685 375 630 376 Q526 354 416 421 Q310 480 204 515 Z M236 459 Q320 411 415 366 Q538 289 647 317 Q724 305 806 260 Q777 298 735 313 Q683 336 635 330 Q538 306 423 381 Q321 427 236 465 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M263 418 Q366 349 433 325 Q545 255 648 282 Q732 253 784 231 Q768 267 705 282 Q669 301 632 293 Q540 271 439 337 Q339 389 263 418 Z M302 368 Q374 319 444 286 Q538 226 641 246 Q690 229 755 207 Q730 242 681 256 Q648 267 606 253 Q535 246 449 299 Q374 335 302 368 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M519 564 Q564 547 601 556 Q646 568 684 562 Q654 581 612 575 Q567 563 519 571 Z M599 696 Q643 687 681 699 Q735 696 772 683 Q747 707 694 714 Q646 703 599 705 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre></details><template><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot; preserveAspectRatio=&quot;none&quot; data-format=&quot;audio-code-mel-v1&quot; data-frames=&quot;92&quot;&gt;
+  &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;#ffffff&quot;/&gt;
+  &lt;g id=&quot;breathy-onset&quot;&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M75 947 Q126 511 229 359 Q400 203 541 324 Q728 350 868 686 Q907 816 923 949 Q778 1013 612 964 L198 982 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M176 911 Q283 551 422 462 Q580 350 738 565 Q813 654 886 890 Q762 957 574 932 Q366 962 176 911 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M214 796 Q355 677 479 673 Q612 617 748 677 Q826 738 843 807 Q705 822 615 779 Q471 750 338 813 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;rising-meow&quot;&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M111 928 Q267 914 403 895 Q533 854 655 868 Q784 870 884 829 Q848 857 756 873 Q688 883 641 882 Q525 872 411 910 Q259 938 111 928 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M133 829 Q267 800 405 755 Q521 680 646 704 Q771 709 856 654 Q872 650 883 653 Q851 688 774 713 Q710 726 642 719 Q538 704 416 771 Q268 830 133 829 Z&quot;/&gt;
+    &lt;path fill=&quot;#a11201&quot; d=&quot;M305 793 Q365 766 420 741 Q483 705 530 703 Q552 701 576 703 Q531 715 489 725 Q450 737 417 749 Q354 781 305 793 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M152 744 Q257 722 398 661 Q542 556 644 580 Q783 582 863 526 Q827 578 777 592 Q706 605 638 599 Q535 585 408 675 Q275 751 152 744 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M218 630 Q311 601 407 553 Q546 466 647 490 Q763 486 844 441 Q822 480 763 495 Q713 513 642 505 Q535 497 416 570 Q309 633 218 630 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M251 549 Q341 518 432 463 Q561 393 647 419 Q736 407 807 378 Q759 427 687 432 Q632 444 582 422 Q477 448 424 482 Q329 536 251 549 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M317 451 Q437 360 517 351 Q588 336 644 365 Q729 347 786 318 Q753 363 659 380 Q612 367 566 370 Q460 374 317 451 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></template>
+        </article>
+        <article data-sample="cat-two-calls">
+          <h3>Two meows</h3>
+          <p class="description">A short call followed by a longer answer.</p>
+          <div class="switch" role="group" aria-label="Two meows version">
+            <button type="button" aria-pressed="true" data-take="latest">Refined</button>
+            <button type="button" aria-pressed="false" data-take="earlier">Earlier</button>
+          </div>
+          <audio aria-label="Two meows playback" controls preload="metadata" src="assets/cat-two-calls.wav"></audio>
+          <figure>
+            <a class="figure-link" href="assets/cat-two-calls.svg"><img width="512" height="512" src="assets/cat-two-calls.svg"
+              alt="SVG rendering of two meows"></a>
+            <figcaption><span>Mel bands ↑</span><span>1.81 s · Time →</span></figcaption>
+          </figure>
+          <div class="files"><a class="wave-link" href="assets/cat-two-calls.wav" download>WAV</a>
+            <a class="svg-link" href="assets/cat-two-calls.svg">Open SVG</a>
+            <a class="source-link" href="assets/cat-two-calls.svg.txt" target="_blank" rel="noopener">SVG source ↗</a></div>
+          <details><summary>Read SVG code</summary><pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot; preserveAspectRatio=&quot;none&quot; data-format=&quot;audio-code-mel-v1&quot; data-frames=&quot;156&quot;&gt;
+  &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;#ffffff&quot;/&gt;
+  &lt;g id=&quot;little-call&quot;&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M60 939 Q107 498 173 402 Q240 353 283 519 Q311 651 367 923 Q304 977 208 958 L78 969 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M92 855 Q132 606 197 541 Q262 533 300 735 Q335 811 346 892 Q269 918 213 867 Q153 898 92 855 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M75 932 Q125 885 180 878 Q235 863 274 888 Q314 898 354 927 Q315 940 273 914 Q220 891 179 897 Q123 923 75 940 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M93 824 Q141 744 189 720 Q235 702 275 747 Q318 784 341 832 Q311 826 274 787 Q231 739 189 750 Q132 780 93 832 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M110 756 Q146 665 193 608 Q239 585 278 657 Q312 707 329 757 Q294 734 267 690 Q226 635 194 644 Q145 714 110 765 Z M128 647 Q166 558 212 514 Q251 512 281 589 Q306 618 314 661 Q285 649 268 608 Q232 548 211 553 Q173 583 128 657 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M146 503 Q183 425 216 421 Q254 422 282 522 Q258 509 237 465 Q210 450 186 479 Q161 509 146 503 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;longer-answer&quot;&gt;
+    &lt;path fill=&quot;#43f787&quot; d=&quot;M439 949 Q462 495 555 316 Q641 202 727 313 Q794 361 845 610 Q894 767 956 968 Q817 1002 702 982 L460 984 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M482 896 Q523 575 615 485 Q709 387 773 520 Q845 649 882 840 Q924 902 936 942 Q843 965 735 958 L501 954 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M455 933 Q516 893 578 877 Q654 850 728 877 Q807 899 853 916 Q906 925 941 942 Q897 952 844 933 Q796 927 736 905 Q654 879 587 896 Q523 925 455 942 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M489 852 Q543 766 600 728 Q675 680 744 727 Q820 772 872 840 Q911 872 925 888 Q890 885 859 860 Q809 809 744 759 Q672 718 603 757 Q544 796 489 859 Z&quot;/&gt;
+    &lt;path fill=&quot;#a11201&quot; d=&quot;M570 766 Q622 704 674 708 Q713 710 750 738 Q716 731 686 727 Q641 725 599 759 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M517 744 Q572 663 613 616 Q687 553 747 604 Q818 660 856 737 Q881 771 897 807 Q875 799 845 753 Q807 695 745 644 Q682 597 620 645 Q568 695 517 754 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M545 654 Q588 554 630 514 Q696 461 755 524 Q822 579 866 680 Q838 685 806 624 Q770 587 745 565 Q686 513 634 553 Q588 601 545 664 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M566 569 Q614 458 652 423 Q709 383 763 441 Q813 487 849 565 Q814 549 773 489 Q711 433 657 454 Q615 497 566 578 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;first-call-upper-voice&quot;&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M94 915 Q143 885 188 883 Q237 872 276 894 Q319 913 345 930 Q305 929 274 905 Q232 891 189 893 Q142 895 94 922 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M130 565 Q171 482 211 469 Q258 453 285 544 Q308 573 320 601 Q285 578 272 547 Q233 492 212 499 Q174 500 130 571 Z M161 446 Q192 373 220 374 Q254 371 278 461 Q303 485 307 518 Q282 500 263 453 Q230 404 220 405 Q194 409 161 446 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M175 386 Q206 332 227 332 Q257 332 275 410 Q291 433 300 457 Q279 445 261 406 Q241 357 228 353 Q206 359 175 386 Z M182 337 Q207 294 228 294 Q250 294 264 348 Q277 378 287 401 Q263 384 255 352 Q240 320 227 318 Q207 319 182 337 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;answer-upper-voice&quot;&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M503 903 Q562 880 598 872 Q657 848 697 856 Q749 864 781 887 Q749 878 696 870 Q661 866 598 885 Q565 893 503 908 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M581 500 Q623 392 654 365 Q707 335 754 394 Q807 443 831 519 Q811 509 787 470 Q757 424 736 409 Q697 374 659 394 Q627 423 581 507 Z M595 446 Q630 351 672 316 Q713 291 750 348 Q802 398 818 456 Q794 442 774 404 Q754 367 735 359 Q701 326 673 344 Q633 377 595 454 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M619 370 Q647 308 676 273 Q718 243 754 303 Q788 336 804 391 Q785 373 755 330 Q713 277 679 300 Q648 337 619 375 Z M646 309 Q667 260 690 238 Q721 213 750 264 Q779 294 792 333 Q775 327 750 296 Q714 248 689 263 Q667 288 646 309 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></pre></details><template><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;1024&quot; height=&quot;1024&quot; viewBox=&quot;0 0 1024 1024&quot; preserveAspectRatio=&quot;none&quot; data-format=&quot;audio-code-mel-v1&quot; data-frames=&quot;156&quot;&gt;
+  &lt;rect width=&quot;1024&quot; height=&quot;1024&quot; fill=&quot;#ffffff&quot;/&gt;
+  &lt;g id=&quot;little-call&quot;&gt;
+    &lt;path fill=&quot;#9cfe40&quot; d=&quot;M60 939 Q107 498 173 402 Q240 353 283 519 Q311 651 367 923 Q304 977 208 958 L78 969 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M92 855 Q132 606 197 541 Q262 533 300 735 Q335 811 346 892 Q269 918 213 867 Q153 898 92 855 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M75 932 Q125 885 180 878 Q235 863 274 888 Q314 898 354 927 Q315 940 273 914 Q220 891 179 897 Q123 923 75 940 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M93 824 Q141 744 189 720 Q235 702 275 747 Q318 784 341 832 Q311 826 274 787 Q231 739 189 750 Q132 780 93 832 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M110 756 Q146 665 193 608 Q239 585 278 657 Q312 707 329 757 Q294 734 267 690 Q226 635 194 644 Q145 714 110 765 Z M128 647 Q166 558 212 514 Q251 512 281 589 Q306 618 314 661 Q285 649 268 608 Q232 548 211 553 Q173 583 128 657 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M146 503 Q183 425 216 421 Q254 422 282 522 Q258 509 237 465 Q210 450 186 479 Q161 509 146 503 Z&quot;/&gt;
+  &lt;/g&gt;
+  &lt;g id=&quot;longer-answer&quot;&gt;
+    &lt;path fill=&quot;#43f787&quot; d=&quot;M439 949 Q462 495 555 316 Q641 202 727 313 Q794 361 845 610 Q894 767 956 968 Q817 1002 702 982 L460 984 Z&quot;/&gt;
+    &lt;path fill=&quot;#d7e535&quot; d=&quot;M482 896 Q523 575 615 485 Q709 387 773 520 Q845 649 882 840 Q924 902 936 942 Q843 965 735 958 L501 954 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M455 933 Q516 893 578 877 Q654 850 728 877 Q807 899 853 916 Q906 925 941 942 Q897 952 844 933 Q796 927 736 905 Q654 879 587 896 Q523 925 455 942 Z&quot;/&gt;
+    &lt;path fill=&quot;#da3907&quot; d=&quot;M489 852 Q543 766 600 728 Q675 680 744 727 Q820 772 872 840 Q911 872 925 888 Q890 885 859 860 Q809 809 744 759 Q672 718 603 757 Q544 796 489 859 Z&quot;/&gt;
+    &lt;path fill=&quot;#a11201&quot; d=&quot;M570 766 Q622 704 674 708 Q713 710 750 738 Q716 731 686 727 Q641 725 599 759 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M517 744 Q572 663 613 616 Q687 553 747 604 Q818 660 856 737 Q881 771 897 807 Q875 799 845 753 Q807 695 745 644 Q682 597 620 645 Q568 695 517 754 Z&quot;/&gt;
+    &lt;path fill=&quot;#f9751d&quot; d=&quot;M545 654 Q588 554 630 514 Q696 461 755 524 Q822 579 866 680 Q838 685 806 624 Q770 587 745 565 Q686 513 634 553 Q588 601 545 664 Z&quot;/&gt;
+    &lt;path fill=&quot;#fbb637&quot; d=&quot;M566 569 Q614 458 652 423 Q709 383 763 441 Q813 487 849 565 Q814 549 773 489 Q711 433 657 454 Q615 497 566 578 Z&quot;/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
+</code></template>
+        </article></div></section>
+</main><script>const entries = [...document.querySelectorAll('[data-sample]')];
+const tracks = entries.map(card => card.querySelector('audio'));
+const views = [...document.querySelectorAll('[data-view]')];
+function showFigure(card) {
+  const mode = views.find(option => option.getAttribute('aria-pressed') === 'true').dataset.view;
+  const take = card.querySelector('[data-take][aria-pressed=true]').dataset.take;
+  const stem = 'assets/' + card.dataset.sample + (take === 'latest' ? '' : '-earlier');
+  const title = card.querySelector('h3').textContent.toLowerCase();
+  const figure = card.querySelector('img');
+  figure.src = stem + (mode === 'svg' ? '.svg' : '-mel.png');
+  figure.alt = mode === 'svg' ? 'SVG rendering of ' + title : 'Mel spectrogram of the ' + title + ' WAV';
+  card.querySelector('.figure-link').href = figure.src;
+}
+for (const view of views) {
+  view.addEventListener('click', () => {
+    for (const option of views) option.setAttribute('aria-pressed', String(option === view));
+    entries.forEach(showFigure);
+  });
+}
+for (const card of entries) {
+  const track = card.querySelector('audio');
+  const buttons = [...card.querySelectorAll('[data-take]')];
+  const base = 'assets/' + card.dataset.sample;
+  const code = card.querySelector('code');
+  const latestSource = code.textContent;
+  const earlierSource = card.querySelector('template').content.querySelector('code').textContent;
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      if (button.getAttribute('aria-pressed') === 'true') return;
+      const latest = button.dataset.take === 'latest';
+      const stem = base + (latest ? '' : '-earlier');
+      const playing = !track.paused;
+      const position = track.currentTime;
+      for (const option of buttons) {
+        option.setAttribute('aria-pressed', String(option === button));
+      }
+      track.src = stem + '.wav';
+      if (Number.isFinite(position) && position > 0) track.currentTime = position;
+      showFigure(card);
+      card.querySelector('.wave-link').href = track.src;
+      card.querySelector('.svg-link').href = stem + '.svg';
+      card.querySelector('.source-link').href = stem + '.svg.txt';
+      code.textContent = latest ? latestSource : earlierSource;
+      if (playing) track.play().catch(() => {});
+    });
+  }
+  track.addEventListener('play', () => {
+    for (const other of tracks) if (other !== track) other.pause();
+  });
+}</script></body></html>

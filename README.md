@@ -6,7 +6,7 @@ Audio2SVG traces equal-energy regions in a log-Mel spectrogram and fits their bo
 
 *“Features? Ask your agent.”*
 
-[Project page and interactive demos](https://dzq84.github.io/Audio2SVG/)
+[Project page and interactive demos](https://dzq84.github.io/Audio2SVG/) · [Agent-authored audio samples](https://dzq84.github.io/Audio2SVG/demos/agent-samples/)
 
 <img src="assets/contours-s1.svg" alt="SVG contour spectrogram for a 1.49-second speech excerpt, shown in the codec’s original fill colors" width="820" />
 
